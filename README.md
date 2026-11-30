@@ -32,6 +32,7 @@
 ## Interactive Maps
 
 - [ViceForge Map](https://viceforge.app/map) — Community-powered interactive Leonida map with weapons, vehicles, collectibles, and easter eggs.
+- [GTA6 GPS](https://gta6gps.com) — Free interactive Leonida map with 3,700+ locations in 83 categories, search and a found tracker, in 12 languages.
 - [MapGenie](https://mapgenie.io) — Interactive game maps with collectible tracking.
 
 ## Community & Social
