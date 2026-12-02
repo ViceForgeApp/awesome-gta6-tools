@@ -11,6 +11,7 @@
 - [All-in-One Platforms](#all-in-one-platforms)
 - [Clip & Video Editors](#clip--video-editors)
 - [Interactive Maps](#interactive-maps)
+- [Performance & Benchmarks](#performance--benchmarks)
 - [Community & Social](#community--social)
 - [News & Trends](#news--trends)
 - [AI Tools](#ai-tools)
@@ -33,6 +34,10 @@
 
 - [ViceForge Map](https://viceforge.app/map) — Community-powered interactive Leonida map with weapons, vehicles, collectibles, and easter eggs.
 - [MapGenie](https://mapgenie.io) — Interactive game maps with collectible tracking.
+
+## Performance & Benchmarks
+
+- [PCPortTracker](https://pcporttracker.com) — FPS by graphics card for the unofficial GTA 6 PC port forks, each number shown with the settings it was measured at and a link to the source report.
 
 ## Community & Social
 
