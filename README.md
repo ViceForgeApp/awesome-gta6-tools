@@ -33,6 +33,7 @@
 
 - [ViceForge Map](https://viceforge.app/map) — Community-powered interactive Leonida map with weapons, vehicles, collectibles, and easter eggs.
 - [MapGenie](https://mapgenie.io) — Interactive game maps with collectible tracking.
+- [ChechuLykaon YT – GTA VI Map & Guide (Spanish)](https://chechulykaonyt.pages.dev/) — Free Spanish interactive Leonida map and chaptered guide with 156 verified discoveries (own captures/clips), 7,008 tracked objectives and a progress checker.
 
 ## Community & Social
 
